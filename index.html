@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Portfólio</title>
+</head>
+
+<body>
+
+    <div class="particulas"></div>
+
+
+
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">Contato</a>
+            </li>
+
+
+
+        </ul>
+
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+
+
+        <img src="./img/foto perfil portfolio.jpg" alt="Foto de Ronaldo Willian" class="foto-perfil">
+        <h1>Ronaldo Willian</h1>
+        <p class="cargo">Desenvolvedor </p>
+
+
+
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Sou Ronaldo Willian, um desenvolvedor que estuda Análise e Desenvolvimento de Sistemas, movido pela
+                curiosidade e pelo prazer de ver uma ideia ganhar vida na tela. 🚀 Gosto de criar soluções práticas, bem
+                pensadas e com um toque de carinho. Trabalho com | HTML | CSS | JavaScript | React | TypeScript | Git |
+                GitHub | NodeJS | MongoDB, sempre buscando escrever código limpo, funcional e que faça sentido para quem
+                vem depois (inclusive eu, rs). Aprender faz parte da minha rotina, e ensinar também faz parte de quem eu
+                sou. 
+
+            </p>
+
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+
+            <div class="projeto-card">
+
+                <img src="./img/2025-08-17 (1).png" alt="Projeto 1" class="projeto-imagem">
+                <div class="caixa-textos-projetos">
+
+                    <h3 class="info-projetos"> Cafeteria</h3>
+                    <p class="paragrafo-projetos">Um projeto que simula uma cafeteria, permitindo que os usuários façam
+                        pedidos e realizem pagamentos online.</p>
+                </div>
+            </div>
+
+            <div class="projeto-card">
+
+
+                <img src="./img/2025-08-17 (3).png" alt="Projeto 2" class="projeto-imagem">
+
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos"> Tela de Login</h3>
+                    <p class="paragrafo-projetos">Este projeto é um sistema de login simples e funcional, desenvolvido
+                        com o
+                        objetivo de aplicar e demonstrar conhecimentos em autenticação de usuários. A interface permite
+                        que
+                        usuários se registrem, façam login e acessem áreas restritas da aplicação.</p>
+                </div>
+            </div>
+
+            <div class="projeto-card">
+
+                <img src="./img/2025-08-17 (6).png" alt="Projeto 3" class="projeto-imagem">
+                <div class="caixa-textos-projetos">
+
+                    <h3 class="info-projetos">starbucks</h3>
+                    <p class="paragrafo-projetos">Este projeto é uma interface interativa inspirada na experiência do
+                        cliente da Starbucks, com foco na seleção de sorvetes e simulação de pagamento. A proposta
+                        combina
+                        um design moderno com funcionalidades que simulam um mini sistema de e-commerce, desde a escolha
+                        do
+                        produto até o processo de finalização da compra.</p>
+                </div>
+            </div>
+
+
+
+            <div class="projeto-card">
+
+                <img src="./img/2025-08-17 (7).png" alt="Projeto 5" class="projeto-imagem">
+
+                <div class="caixa-textos-projetos">
+
+                    <h3 class="info-projetos">Página de Viagens</h3>
+                    <p class="paragrafo-projetos">Um projeto que simula uma plataforma de viagens, permitindo que os
+                        usuários explorem diferentes países e culturas, além de planejar suas viagens de forma
+                        interativa.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="projeto-card">
+
+                <img src="./img/2025-08-17.png" alt="Projeto 6" class="projeto-imagem">
+
+
+                <div class="caixa-textos-projetos">
+
+                    <h3 class="info-projetos">Nike</h3>
+                    <p class="paragrafo-projetos">Um projeto que simula uma plataforma de e-commerce para a Nike,
+                        permitindo
+                        que os usuários explorem diferentes produtos, façam compras e acompanhem seus pedidos de forma
+                        interativa.</p>
+                </div>
+
+            </div>
+
+
+  <div class="projeto-card">
+
+                <img src="./img/2025-08-17 (5).png" alt="Projeto 7" class="projeto-imagem">
+
+
+                <div class="caixa-textos-projetos">
+
+                    <h3 class="info-projetos">Encanadores Mario & Luigi</h3>
+                    <p class="paragrafo-projetos">Um projeto que simula um serviço de encanamento, onde os usuários podem
+                        solicitar serviços de encanadores inspirados nos personagens Mario e Luigi.</p>
+                </div>
+
+            </div>
+
+
+
+
+
+        </div>
+
+    </section>
+
+    <section id="contatos" class="contatos">
+
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+        <form class="formulario-contato" id="formulario" onsubmit="enviarwhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua Mensagem" rows="4" id="mensagem"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+
+
+        </form>
+
+    </section>
+
+    <script>
+
+        function enviarwhats(event) {
+
+            event.preventDefault(); // Impede o envio do formulário padrão
+            const nome = document.getElementById('nome').value;
+            const mensagem = document.getElementById('mensagem').value;
+            const telefone = '5516993259119';
+
+            const texto = `Olá, meu nome é ${nome},${mensagem}`
+            const msgFormatada = encodeURIComponent(texto)
+
+            const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+
+
+            window.open(url, '_blank')
+        }
+
+
+    </script>
+</body>
+
+</html>
